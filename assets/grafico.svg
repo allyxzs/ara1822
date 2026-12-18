@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480">
+<rect width="920" height="480" fill="#0a1220"/>
+<text x="46" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#eef6ff">ARA 1822 — Leg distance per stop (km)</text>
+<line x1="46" y1="400.0" x2="880" y2="400.0" stroke="#ffffff" stroke-opacity=".35"/>
+<rect x="70" y="400.0" width="110" height="3.0" rx="10" fill="#facc15"/>
+<text x="125" y="390.0" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#eef6ff">0</text>
+<text x="125" y="430" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b9d2ea">Lagoa Serena</text>
+<rect x="226" y="202.0" width="110" height="198.0" rx="10" fill="#facc15"/>
+<text x="281" y="192.0" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#eef6ff">210</text>
+<text x="281" y="430" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b9d2ea">Ponte Baixa</text>
+<rect x="382" y="70.0" width="110" height="330.0" rx="10" fill="#facc15"/>
+<text x="437" y="60.0" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#eef6ff">350</text>
+<text x="437" y="430" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b9d2ea">Serra Alta</text>
+<rect x="538" y="183.1" width="110" height="216.9" rx="10" fill="#facc15"/>
+<text x="593" y="173.1" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#eef6ff">230</text>
+<text x="593" y="430" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b9d2ea">Vale do Rio</text>
+<rect x="694" y="164.3" width="110" height="235.7" rx="10" fill="#facc15"/>
+<text x="749" y="154.3" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#eef6ff">250</text>
+<text x="749" y="430" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b9d2ea">Praia do Farol</text>
+</svg>
