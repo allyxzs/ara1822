@@ -1,0 +1,59 @@
+{
+  "vehicle_height_m": 3.1,
+  "max_drive_km_per_day": 320,
+  "stops": [
+    {
+      "name": "Lagoa Serena",
+      "km_from_start": 0,
+      "height_limit_m": 4.0,
+      "hookups": [
+        "water",
+        "power",
+        "sewer"
+      ],
+      "fee_per_night": 45,
+      "nights": 2
+    },
+    {
+      "name": "Ponte Baixa",
+      "km_from_start": 210,
+      "height_limit_m": 2.9,
+      "hookups": [
+        "power"
+      ],
+      "fee_per_night": 30,
+      "nights": 1
+    },
+    {
+      "name": "Serra Alta",
+      "km_from_start": 560,
+      "height_limit_m": 3.6,
+      "hookups": [
+        "water",
+        "power"
+      ],
+      "fee_per_night": 55,
+      "nights": 3
+    },
+    {
+      "name": "Vale do Rio",
+      "km_from_start": 790,
+      "height_limit_m": 4.2,
+      "hookups": [],
+      "fee_per_night": 0,
+      "nights": 1
+    },
+    {
+      "name": "Praia do Farol",
+      "km_from_start": 1040,
+      "height_limit_m": 3.8,
+      "hookups": [
+        "water",
+        "power",
+        "sewer"
+      ],
+      "fee_per_night": 70,
+      "nights": 4
+    }
+  ]
+}
